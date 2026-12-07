@@ -240,6 +240,14 @@ OFL-1.1 --- This license applies to:
   Source: https://github.com/TypeNetwork/Roboto-Flex
   Notice: Copyright 2017 The Roboto Flex Project Authors
 
+* Aref Ruqaa Ink font, subset to the letter TAH (U+0637).
+
+  Path: `files/fonts/ArefRuqaaInk-Regular.subset.ttf`
+  Source: https://github.com/aliftype/aref-ruqaa
+  Notice: Copyright 2015-2022 The Aref Ruqaa Project Authors
+          (https://github.com/aliftype/aref-ruqaa), with Reserved Font Name
+          EURM10.
+
 -----------------------------------------------------------
 SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
 -----------------------------------------------------------

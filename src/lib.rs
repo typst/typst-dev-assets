@@ -66,6 +66,7 @@ files! {
     "data/yaml-types.yaml",
     "data/zoo.csv",
     "data/zoo.json",
+    "fonts/ArefRuqaaInk-Regular.subset.ttf",
     "fonts/Asana-Math.otf",
     "fonts/Cantarell-VF.otf",
     "fonts/CascadiaCode-Regular.ttf",
